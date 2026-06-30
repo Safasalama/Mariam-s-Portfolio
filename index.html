@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mariam Wael – Architectural Designer</title>
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+    <div class="container">
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-bg"></div>
+    <h1 class="hero-name">
+      <span>Mariam</span>
+      <span>Wael</span>
+    </h1>
+    <p class="hero-subtitle gradient-text">Architectural Engineer</p>
+    <a href="#projects" class="btn-portfolio">View Portfolio</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="about-label gradient-text">About Me</p>
+          <h2 class="about-title">Designing spaces<br>that <em>tell a story</em></h2>
+          <div class="about-divider"></div>
+          <p class="about-body">
+            I'm Mariam Wael, an Architectural Engineer with a passion for creating spaces
+            that balance function with beauty. My work is rooted in careful listening —
+            understanding how people live, work, and move — then translating that into
+            architecture that feels both intentional and effortless.
+          </p>
+          <a href="#contact" class="btn-portfolio mt-4 d-inline-block">Get In Touch</a>
+        </div>
+        <div class="col-lg-5 offset-lg-1">
+          <div class="about-img-wrap">
+            <div class="layer"></div>
+            <img src="./imgs/about-img.jpeg" alt="Mariam Wael" class="about-img"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <h2 class="projects-title">Featured Projects</h2>
+        <p class="projects-desc">
+          Explore our portfolio of innovative architectural solutions that push the boundaries
+          of design while respecting environmental and social contexts.
+        </p>
+      </div>
+
+      <div class="projects-filter d-flex justify-content-center gap-3 mb-5">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="interior">Interior</button>
+      </div>
+
+      <div class="row g-4" id="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="architecture">
+          <div class="project-card"
+            data-badge="Residential"
+            data-title="Residential Complex in New Alamein City"
+            data-location="Alamein, Egypt"
+            data-year="2024"
+            data-type="Residential Architecture"
+            data-area="12,500 m²"
+            data-desc="A modern residential complex designed to integrate with the coastal landscape of New Alamein City. Emphasizes natural light, open spaces, and a strong connection between indoor and outdoor living."
+            data-images='[{"src":"./imgs/pr1/MASTERpr1.jpeg","label":"3D Render"},{"src":"./imgs/pr1/render2.jpeg","label":"3D Render"},{"src":"./imgs/pr1/plan.jpg","label":"Floor Plan"},{"src":"./imgs/pr1/elevation.jpg","label":"Elevation"},{"src":"./imgs/pr1/section.jpg","label":"Section"}]'>
+            <div class="project-img-wrap">
+              <img src="./imgs/pr1/MASTERpr1.jpeg" alt="Residential Complex" class="project-img"/>
+              <span class="project-badge">Residential</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Residential Complex in New Alamein City</h3>
+              <p class="project-location">Alamein, Egypt</p>
+              <p class="project-year">2024</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="architecture">
+          <div class="project-card"
+            data-badge="Architecture"
+            data-title="Mixed Used Building"
+            data-location="Egypt"
+            data-year="2024"
+            data-type="Mixed Use"
+            data-area="8,200 m²"
+            data-desc="A multi-functional building combining residential, commercial, and recreational spaces into a cohesive architectural form designed for flexibility and urban integration."
+            data-images='[{"src":"./imgs/project2.jpg","label":"3D Render"},{"src":"./imgs/pr2/plan.jpg","label":"Floor Plan"},{"src":"./imgs/pr2/elevation.jpg","label":"Elevation"}]'>
+            <div class="project-img-wrap">
+              <img src="./imgs/project2.jpg" alt="Mixed Used Building" class="project-img"/>
+              <span class="project-badge">Architecture</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Mixed Used Building</h3>
+              <p class="project-location">Egypt</p>
+              <p class="project-year">2024</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="architecture">
+          <div class="project-card"
+            data-badge="Architecture"
+            data-title="Educational Hospital"
+            data-location="New Mansoura, Egypt"
+            data-year="2024"
+            data-type="Healthcare"
+            data-area="25,000 m²"
+            data-desc="An educational hospital designed to serve both clinical and academic functions. Prioritizes patient comfort, natural ventilation, and efficient circulation for staff and students."
+            data-images='[{"src":"./imgs/pr3/pr3.png","label":"3D Render"},{"src":"./imgs/pr3/plan.jpg","label":"Floor Plan"},{"src":"./imgs/pr3/elevation.jpg","label":"Elevation"},{"src":"./imgs/pr3/section.jpg","label":"Section"}]'>
+            <div class="project-img-wrap">
+              <img src="./imgs/pr3/pr3.png" alt="Educational Hospital" class="project-img"/>
+              <span class="project-badge">Architecture</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Educational Hospital</h3>
+              <p class="project-location">New Mansoura, Egypt</p>
+              <p class="project-year">2024</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="interior">
+          <div class="project-card"
+            data-badge="Interior"
+            data-title="New Mansoura University Entrance"
+            data-location="New Mansoura, Egypt"
+            data-year="2024"
+            data-type="Interior Design"
+            data-area="3,400 m²"
+            data-desc="A grand entrance design combining modern architectural language with functional spatial planning, creating a welcoming and iconic gateway for students and visitors."
+            data-images='[{"src":"./imgs/pr4/pr4.jpeg","label":"3D Render"},{"src":"./imgs/pr4/render2.jpeg","label":"3D Render"},{"src":"./imgs/pr4/plan.jpg","label":"Floor Plan"}]'>
+            <div class="project-img-wrap">
+              <img src="./imgs/pr4/pr4.jpeg" alt="University Entrance" class="project-img"/>
+              <span class="project-badge">Interior</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">New Mansoura University Entrance</h3>
+              <p class="project-location">New Mansoura, Egypt</p>
+              <p class="project-year">2024</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+<section id="services">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="row align-items-start mb-5">
+      <div class="col-lg-5">
+        <p class="about-label gradient-text">What We Offer</p>
+        <h2 class="services-title">Our <em>Services</em></h2>
+      </div>
+      <div class="col-lg-6 offset-lg-1 d-flex align-items-end">
+        <p class="services-desc">
+          We create thoughtful architectural spaces that balance beauty with function —
+          from intimate interiors to bold exterior forms and full architectural concepts.
+        </p>
+      </div>
+    </div>
+
+    <!-- Services List -->
+    <div class="services-list">
+
+      <div class="service-row">
+        <div class="service-row-left">
+          <span class="service-num">01</span>
+          <h3 class="service-name">Interior Design</h3>
+        </div>
+        <p class="service-row-desc">
+          Crafting interiors that feel alive — from spatial planning and material selection
+          to lighting design and finishing details.
+        </p>
+        <span class="service-arrow">→</span>
+      </div>
+
+      <div class="service-row">
+        <div class="service-row-left">
+          <span class="service-num">02</span>
+          <h3 class="service-name">Exterior Design</h3>
+        </div>
+        <p class="service-row-desc">
+          Bold facades and outdoor spaces that make a lasting first impression,
+          balancing aesthetics with structural integrity.
+        </p>
+        <span class="service-arrow">→</span>
+      </div>
+
+      <div class="service-row">
+        <div class="service-row-left">
+          <span class="service-num">03</span>
+          <h3 class="service-name">Architecture</h3>
+        </div>
+        <p class="service-row-desc">
+          Full architectural proposals from concept to construction drawings —
+          residential, commercial, and institutional projects.
+        </p>
+        <span class="service-arrow">→</span>
+      </div>
+
+      <div class="service-row">
+        <div class="service-row-left">
+          <span class="service-num">04</span>
+          <h3 class="service-name">Consultation</h3>
+        </div>
+        <p class="service-row-desc">
+          Expert guidance at any stage of your project — design reviews,
+          feasibility studies, and creative direction.
+        </p>
+        <span class="service-arrow">→</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Left: Info -->
+      <div class="col-lg-5">
+        <p class="about-label gradient-text">Get In Touch</p>
+        <h2 class="about-title">Let's build<br><em>something</em><br>remarkable.</h2>
+        <div class="about-divider"></div>
+        <p class="about-body">
+          Feel free to reach out — I'd love to hear about your vision.
+        </p>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <span class="contact-info-label">Email</span>
+            <a href="mailto:mariam@email.com" class="contact-info-val">mariamwael484@gmail.com</a>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-label">Phone</span>
+            <a href="tel:+201234567890" class="contact-info-val">01111588729</a>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-label">Location</span>
+            <span class="contact-info-val">Cairo, Egypt</span>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-label">Available For</span>
+            <span class="contact-info-val">Freelance & Full-time</span>
+          </div>
+        </div>
+
+        <!-- Social -->
+        <div class="contact-socials">
+          <a href="#" class="contact-social-link">Behance</a>
+          <span class="contact-social-sep">·</span>
+          <a href="#" class="contact-social-link">LinkedIn</a>
+          <span class="contact-social-sep">·</span>
+          <a href="#" class="contact-social-link">Instagram</a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="col-lg-6 offset-lg-1">
+        <form class="contact-form" id="contactForm">
+
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="contact-field">
+                <label class="contact-label">Full Name</label>
+                <input type="text" class="contact-input" placeholder="Your name" required/>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="contact-field">
+                <label class="contact-label">Email</label>
+                <input type="email" class="contact-input" placeholder="your@email.com" required/>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="contact-field">
+                <label class="contact-label">Project Type</label>
+                <select class="contact-input contact-select">
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Interior Design</option>
+                  <option>Exterior Design</option>
+                  <option>Architecture</option>
+                  <option>Consultation</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="contact-field">
+                <label class="contact-label">Message</label>
+                <textarea class="contact-input contact-textarea"
+                  placeholder="Tell me about your project..." rows="5" required></textarea>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn-portfolio w-100 text-center contact-submit">
+                Send Message
+              </button>
+              <p class="contact-success" id="contactSuccess">
+                ✓ Message sent! I'll get back to you soon.
+              </p>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container d-flex justify-content-between align-items-center flex-wrap gap-3 fw-bold">
+    <span class="footer-brand">Mariam Wael</span>
+    <span class="footer-copy">© 2026 All rights reserved.</span>
+  </div>
+</footer>
+
+  <!-- PROJECT OVERLAY -->
+  <div class="proj-overlay" id="projOverlay">
+    <button class="proj-close" id="projClose">&#x2715;</button>
+    <div class="proj-overlay-inner">
+
+      <!-- Left: Gallery -->
+      <div class="proj-gallery">
+        <div class="proj-main-img-wrap">
+          <img src="" alt="" class="proj-main-img" id="projMainImg"/>
+          <button class="proj-nav proj-prev" id="projPrev">&#8592;</button>
+          <button class="proj-nav proj-next" id="projNext">&#8594;</button>
+        </div>
+        <div class="proj-thumbs" id="projThumbs"></div>
+      </div>
+
+      <!-- Right: Details -->
+      <div class="proj-details">
+        <span class="project-badge" id="projBadge"></span>
+        <h2 class="proj-title" id="projTitle"></h2>
+        <div class="proj-meta">
+          <div class="proj-meta-item">
+            <span class="proj-meta-label">Location</span>
+            <span class="proj-meta-val" id="projLocation"></span>
+          </div>
+          <div class="proj-meta-item">
+            <span class="proj-meta-label">Year</span>
+            <span class="proj-meta-val" id="projYear"></span>
+          </div>
+          <div class="proj-meta-item">
+            <span class="proj-meta-label">Type</span>
+            <span class="proj-meta-val" id="projType"></span>
+          </div>
+          <div class="proj-meta-item">
+            <span class="proj-meta-label">Area</span>
+            <span class="proj-meta-val" id="projArea"></span>
+          </div>
+        </div>
+        <div class="proj-divider"></div>
+        <p class="proj-desc" id="projDesc"></p>
+        <div class="proj-tabs" id="projTabs"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
